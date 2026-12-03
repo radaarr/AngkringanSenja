@@ -61,6 +61,17 @@
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
+
+  /* scroll-craft theme: warm traditional-modern, brand names these colours */
+  --sc-canvas: var(--color-cream-50);
+  --sc-surface: #ffffff;
+  --sc-ink: var(--color-ink-900);
+  --sc-ink-soft: var(--color-ink-600);
+  --sc-accent: var(--color-terracotta-500);
+  --sc-accent-ink: var(--color-cream-50);
+  --sc-font-display: var(--font-display);
+  --sc-font-text: var(--font-sans);
+  --sc-measure: 62ch;
 }
 
 html { scroll-behavior: smooth; }

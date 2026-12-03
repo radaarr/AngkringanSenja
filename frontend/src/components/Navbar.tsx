@@ -41,7 +41,7 @@ export function Navbar() {
           <NavLink to="/cart" className={({ isActive }) => `relative inline-flex items-center gap-2 ${linkBase} ${active(isActive)}`}>
             {({ isActive }) => <><ShoppingBag size={16} aria-hidden="true" /><span>Keranjang</span>{count > 0 && <span className="inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-terracotta-600 px-1.5 text-[11px] font-semibold text-white">{count}</span>}<span className={`absolute -bottom-1 left-0 h-px bg-current transition-all duration-300 ${isActive ? 'w-full' : 'w-0 group-hover:w-full'}`} /></>}
           </NavLink>
-          <Link to="/menu" className={`group inline-flex min-h-11 items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition ${darkHero ? 'bg-cream-50 text-brand-900 hover:bg-terracotta-600 hover:text-white' : 'bg-brand-900 text-cream-50 hover:bg-terracotta-600'}`}>
+          <Link to="/menu" className={`group inline-flex min-h-11 items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition ${darkHero ? 'bg-cream-50 text-brand-900 hover:bg-terracotta-600 hover:text-white' : 'bg-brand-900 text-white hover:bg-terracotta-600'}`}>
             Pesan Sekarang <ArrowUpRight size={15} aria-hidden="true" className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
           </Link>
         </nav>

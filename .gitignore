@@ -31,6 +31,12 @@ Thumbs.db
 *.sublime-project
 *.sublime-workspace
 
+# scroll-craft workspace (keep sources/BRIEF/FINGERPRINTS; drop deps + generated shots)
+scrollcraft/**/node_modules/
+scrollcraft/**/lab/
+scrollcraft/**/package.json
+scrollcraft/**/package-lock.json
+
 # Logs
 *.log
 backend-dev.err.log
